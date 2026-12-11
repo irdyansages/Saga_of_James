@@ -16,7 +16,7 @@ After that the party arrives to a smaller human settlement which was recently ov
 
 James decides to help them to drive away orcs and rescue his village's hunters. But firstly, they need to defeat their troll, goblin and naga allies. Trolls and goblins are in the village itself and are immediately taken care of. Then the party goes after nagas who inhabit a nearby river. They set up an ambush and kill their leader. After that they return to the village to fight the orcs. James and the partisans’ leader decide to ambush one group of enemy soldiers at a time and then challenge their leader.
 
-In the end, they win the battle. The locals are to celebrate their regained freedom and invite James to join. He declines, claiming that he needs to return to his village with their hunters and bids them farewell. Belinda decides to stay with the party until they return home and guide them on the journey. It is peaceful until they approach the village’s graveyard. The dead have just started to raise from their graves and attack the villagers. The party joins the villagers and James’s brother and together take care of them.
+In the end, they win the battle. The locals are to celebrate their regained freedom and invite James to join. He declines, claiming that he needs to return to his village with their hunters and bids them farewell. Belinda decides to stay with the party until they return home and guide them on the journey. It is peaceful until they approach the village’s graveyard. The dead have just started to raise from their graves and attack the villagers. The party joins the villagers and James’s brother and together take care of them. After the battle, they realize that the undead were raised intentionally by a dark sorcerer who managed to escape before they could catch him.
 
 After the battle Belinda expresses her feelings for James and her desire to stay in the village with him. He eventually manages to say that he feels the same and they proclaim themselves husband and wife. James’ brother returns to the earl’s army as his vacation is over. James gives Ligwyn a report about his mission. Ligwyn is concerned about orcish attacks and starts planning how to defend the village from their potential attack.
 
@@ -28,7 +28,7 @@ So after the villagers are equipped to protect themselves from potential attacks
 
 Eventually they find a perfect place for the couple but they realize that it is occupied by a dragon and his drakes who attack the party. Amid the fight, James manages to convince the dragon that he means no harms and just wants to live there peacefully with his wife. The dragon agrees to let them settle there in exchange for their service in the future and entrusts a powerful artifact Rod of Hope to James.
 
-Sometime after they settle, his home village is once again attacked by a powerful necromancer which they help fight but in the chaos his sister vanishes. He goes to look for her. He later finds out that she was kidnapped by that necromancer who was able to escape the battle. James vows to find and defeat the necromancer and save his sister before he dies.
+Sometime after they settle, his home village is once again attacked by the same powerful necromancer who raised the dead at the graveyard. They help fight him off, but in the chaos his sister vanishes. He goes to look for her. He later finds out that she was kidnapped by that necromancer who was able to escape the battle. James vows to find and defeat the necromancer and save his sister before he dies.
 
 ## Volume II.
 
@@ -51,3 +51,25 @@ Once they found the artifact, the elementalist reveals that he actually serves J
 A battle ensues between the two elemental wizards. They are evenly matched. James is only able to defeat his adversary by sacrificing the Rod of Hope. After his victory he again hides the artifact and puts protective spells around it.
 
 When the artifact is protected again, James returns to his place to inform the dragon of the fate of the rod entrusted to him. He apologies for destroying it but the dragon tells him that it was meant to be used this way when all hope is lost. That lifts the mage's spirits a bit.
+
+## Volume IV.
+
+Still searching for his kidnapped sister and the necromancer, James travels near a great elven forest where he reunites with his former fellow student from the Academy, Guiscard. Guiscard warns him that strange, unnatural things are happening inside the woods: elven patrols are disappearing and animals are found drained of blood.
+
+Together, they enter the forest and meet an elven princess who leads the defense of her homeland. James and Guiscard agree to help the elves deal with the threat. During their battles in the woods, they discover that the attackers are unstable, early prototypes of a new dark race, vampires, created by James' arch-enemy to test their strength. Over the course of their journey, the elven princess develops romantic feelings for James, admiring his humility and power. However, James gently turns her down, as he is still mourning Belinda and is not ready for a new relationship. The princess respects his feelings, and they remain close friends and allies.
+
+Following the trail of the creatures, James, Guiscard, and the princess locate the necromancer's hidden lair. The necromancer manages to flee once again, leaving behind his first successful creation to stop them: James' sister, now fully transformed into a powerful vampire. She possesses an unnatural enchanting aura that prevents any man from raising a weapon against her, with the sole exception of her brother, James. Left with no other choice to free her from her cursed existence, James is forced to defeat and kill his own sister in a tragic duel. Heartbroken, he buries her, while the elven princess promises that her people will stand by his side when the time comes to strike back at the necromancer.
+
+## Volume V.
+
+Some time later, the necromancer uses the knowledge gained from his experiments to create an entire army of vampires and launches a massive invasion across the Northlands, threatening James' home village and neighboring realms. Realizing he cannot stop this threat alone, James sets out with Guiscard to gather all the allies he has made throughout his journey.
+
+He rallies the defenders of his home village (including his elder brother), the elves led by the princess, the dwarves, the white mage Cateline whose light magic proves crucial against the creatures of the night and finally calls upon the dragon to fulfill their ancient pact. Together, this grand alliance confronts the vampire legions in a decisive war. With the combined strength of his friends, James finally defeats the necromancer and destroys his vampire army, bringing peace back to the Northlands.
+
+## Volume VI.
+
+Right after the great victory against the necromancer, James is approached by a mysterious group of powerful wizards, a secret circle from the Great Academy of Alduin who watch over the balance of Wesnoth from the shadows. Impressed by his mastery of elemental magic and his deeds, they offer him a place among them, promising that together they can prevent future tragedies and wars. Exhausted by loss and grief, James agrees after some persuasion and vanishes with them.
+
+From the perspective of the outside world, James reappears in the wilderness a short time later, completely confused and suffering from amnesia. He does not remember who he is, where he came from, or why he possesses great magical abilities. As he helps local villagers defend themselves against dangers, he gradually reunites with his old friends: Guiscard, Cateline, and the elven princess who help him piece together his past and recover his lost memories and spells.
+
+James eventually remembers the truth: inside the secret circle, he discovered their grand plan to end the Wesnoth civil war and drive the orcs out of the Northlands permanently. However, their ritual would achieve this peace by stripping people of their free will and devastating everything outside their control, including independent settlements and magical creatures. Unable to accept peace at the cost of freedom and innocent lives, James rebelled against the circle. Rather than killing him, the wizards cast him out and wiped his memory. Determined to stop them, James rallies his friends and the dragon once more, assaults the circle's ritual site, and destroys their magical nexus, saving the free will of Wesnoth's people, though leaving the Northlands vulnerable to the dark times that will eventually become known as the Age of Fear.
