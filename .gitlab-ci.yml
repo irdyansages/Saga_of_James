@@ -4,8 +4,12 @@ stages:
 .test_job: &test_job
   stage: test
   
+  before_script:
+    - mkdir -p /tmp/addons
+    - wesnoth_addon_manager -a add-ons.wesnoth.org -p $SERVER_PORT -c /tmp/addons -d War_of_Legends
+  
   script:
-    - wmllint --dryrun /usr/share/games/wesnoth/data/core .
+    - '! wmllint --dryrun /usr/share/games/wesnoth/data/core /tmp/addons/War_of_Legends . 2>&1 | grep -Ev "(^\"?/tmp/addons/|^wmllint: (converting /tmp/addons/|\./\.git excluded))"'
     - wmlindent --dryrun .
 
 test:1.20:
@@ -13,3 +17,4 @@ test:1.20:
   image: konecnyjakub/wesnoth:1.20
   variables:
     WESNOTH_VERSION: "1.20"
+    SERVER_PORT: "1.20.x"
