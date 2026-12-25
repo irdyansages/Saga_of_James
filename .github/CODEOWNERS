@@ -25,6 +25,7 @@ scenarios/              @irdyansages/wml-wizards @irdyansages/lore-masters
 
 # Lore documents
 Storyline.md            @irdyansages/lore-masters
+Volume 1 Board.md		@irdyansages/lore-masters
 
 # Maps
 *.map                   @irdyansages/map-makers
